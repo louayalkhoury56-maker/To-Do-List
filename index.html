@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Tasks</h1>
+    </header>
+
+    <form class="task-form" id="taskForm">
+      <input 
+        type="text" 
+        id="taskInput" 
+        class="task-input" 
+        placeholder="What needs to be done?" 
+        autocomplete="off"
+        aria-label="New task"
+      >
+      <button type="submit" id="addTaskBtn" class="btn btn-add" aria-label="Add task">Add</button>
+    </form>
+
+    <ul class="task-list" id="taskList"></ul>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
